@@ -6,7 +6,6 @@
   Hi, I'm Karina Alvarez
   <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="28">
 </h3>
----
 
 - 👩‍💻 I'm a Computer Engineering student passionate about technology, software development, and data-driven solutions. I enjoy solving problems, exploring new technologies, and continuously growing professionally.
 
@@ -20,20 +19,11 @@
 
 - 📫 How to reach me: alvarezkarina0609@gmail.com
 
----
 <p>
  <h2>📚📖✏️ </h2>
   - English: Intermediate (60%)
 </p>
 <p>
----
-
-<h2>💻 Technologies Used
-<img src="https://media2.giphy.com/media/QssGEmpkyEOhBCb7e1/giphy.gif?cid=ecf05e47a0n3gi1bfqntqmob8g9aid1oyj2wr3ds3mg700bl&rid=giphy.gif" width="32px">
-</h2>
-
-<div style="display: flex; align-items: center; gap: 10px; flex-wrap: wrap;">
-**Programming Languages & Development**
 
 <h2>💻 Technologies & Tools
 <img src="https://media2.giphy.com/media/QssGEmpkyEOhBCb7e1/giphy.gif?cid=ecf05e47a0n3gi1bfqntqmob8g9aid1oyj2wr3ds3mg700bl&rid=giphy.gif" width="32px">
