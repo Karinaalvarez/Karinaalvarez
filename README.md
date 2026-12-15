@@ -49,12 +49,11 @@
 <img width="32px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" title="PostgreSQL">
 <img width="32px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/apacheairflow/apacheairflow-original.svg" title="Apache Airflow">
 <img width="32px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/apachespark/apachespark-original.svg" title="Apache Spark">
+<!-- Power BI -->
+<img width="32px" src="https://cdn.simpleicons.org/powerbi/F2C811" title="Power BI">
 
-<!-- Data Visualization -->
-<img width="32px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/powerbi/powerbi-original.svg" title="Power BI">
-
-<!-- Cloud Computing -->
-<img width="32px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" title="AWS">
+<!-- AWS -->
+<img width="32px" src="https://cdn.simpleicons.org/amazonaws/FFFFFF" title="AWS">
 <img width="32px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/googlecloud/googlecloud-original.svg" title="Google Cloud">
 
 <!-- Tools & Platforms -->
