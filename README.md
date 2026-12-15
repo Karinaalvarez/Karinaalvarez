@@ -1,12 +1,11 @@
-&#x20;\<div align="center">
-&#x20; \<img width="100%" src="[https://capsule-render.vercel.app/api?type=waving&height=100&color=gradient&reversal=true](https://capsule-render.vercel.app/api?type=waving\&height=100\&color=gradient\&reversal=true)" />
-\</div>
+<div align="center">
+   <img width=100% src=https://capsule-render.vercel.app/api?type=waving&height=100&color=gradient&reversal=true />
+</div>
 
-\<h3 align="center">
-&#x20; Hi, I'm Karina Alvarez
-&#x20; \<img src="[https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif](https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif)" width="28">
-\</h3>
-
+<h3 align="center">
+  Hi, I'm Karina Alvarez
+  <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="28">
+</h3>
 ---
 
 - 👩‍💻 I'm a Computer Engineering student passionate about technology, software development, and data-driven solutions. I enjoy solving problems, exploring new technologies, and continuously growing professionally.
@@ -19,20 +18,21 @@
 
 - 🌱 Always learning, building projects, and looking for new challenges.
 
-- 📫 How to reach me: [**alvarezkarina0609@gmail.com**](mailto\:alvarezkarina0609@gmail.com)
+- 📫 How to reach me: alvarezkarina0609@gmail.com
 
 ---
-
-\<h2>📚 Languages\</h2>
-
-- English: Intermediate (60%)
-
+<p>
+ <h2>📚📖✏️ </h2>
+  - English: Intermediate (60%)
+</p>
+<p>
 ---
 
-\<h2>💻 Technologies & Tools
-\<img src="[https://media2.giphy.com/media/QssGEmpkyEOhBCb7e1/giphy.gif?cid=ecf05e47a0n3gi1bfqntqmob8g9aid1oyj2wr3ds3mg700bl&rid=giphy.gif](https://media2.giphy.com/media/QssGEmpkyEOhBCb7e1/giphy.gif?cid=ecf05e47a0n3gi1bfqntqmob8g9aid1oyj2wr3ds3mg700bl\&rid=giphy.gif)" width="32px">
-\</h2>
+<h2>💻 Technologies Used
+<img src="https://media2.giphy.com/media/QssGEmpkyEOhBCb7e1/giphy.gif?cid=ecf05e47a0n3gi1bfqntqmob8g9aid1oyj2wr3ds3mg700bl&rid=giphy.gif" width="32px">
+</h2>
 
+<div style="display: flex; align-items: center; gap: 10px; flex-wrap: wrap;">
 **Programming Languages & Development**
 
 \<div>
